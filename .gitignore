@@ -1,0 +1,30 @@
+# Lua
+*.luac
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+
+# Node/npm
+node_modules/
+
+# Python
+__pycache__/
+*.pyc
+
+# Mac/Linux backup files
+*~
+*.swp
+
+# Windows
+*.bak
+*.tmp
+
+# Git
+.git/
